@@ -1,0 +1,32 @@
+{
+  "Metadata": {
+    "title": "Claude Code Quiz",
+    "description": "Learn Claude Code by answering true or false, from business concepts to advanced features."
+  },
+  "Header": {
+    "home": "Claude Code Quiz, home page",
+    "language": "Language",
+    "skip": "Skip to content"
+  },
+  "Footer": {
+    "independent": "Independent project, not affiliated with Anthropic."
+  },
+  "Home": {
+    "title": "How well do you know Claude Code?",
+    "subtitle": "Judge 20 statements as true or false. After each answer, you get an explanation and a link to learn more.",
+    "levelsTitle": "One path, four levels",
+    "levelsIntro": "Everyone starts with business value and works up to automation.",
+    "questions": "{count, plural, one {# question} other {# questions}}"
+  },
+  "Levels": {
+    "business": { "name": "Business", "description": "What it is, what it is for, security and costs." },
+    "beginner": { "name": "Beginner", "description": "Installation, first commands and context." },
+    "intermediate": { "name": "Intermediate", "description": "Permissions, settings, MCP and skills." },
+    "advanced": { "name": "Advanced", "description": "Hooks, subagents, plugins and automation." }
+  },
+  "NotFound": {
+    "title": "Page not found",
+    "description": "The address may have changed or may not exist.",
+    "back": "Back to home"
+  }
+}

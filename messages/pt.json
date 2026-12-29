@@ -1,0 +1,32 @@
+{
+  "Metadata": {
+    "title": "Quiz Claude Code",
+    "description": "Aprenda Claude Code respondendo verdadeiro ou falso, dos conceitos de negócio aos recursos avançados."
+  },
+  "Header": {
+    "home": "Quiz Claude Code, página inicial",
+    "language": "Idioma",
+    "skip": "Ir para o conteúdo"
+  },
+  "Footer": {
+    "independent": "Projeto independente, sem vínculo com a Anthropic."
+  },
+  "Home": {
+    "title": "Quanto você sabe sobre Claude Code?",
+    "subtitle": "São 20 afirmações para julgar como verdadeiras ou falsas. A cada resposta, você vê a explicação e um link para se aprofundar.",
+    "levelsTitle": "Uma trilha, quatro níveis",
+    "levelsIntro": "Todos começam pelo valor para o negócio e avançam até a automação.",
+    "questions": "{count, plural, one {# pergunta} other {# perguntas}}"
+  },
+  "Levels": {
+    "business": { "name": "Negócio", "description": "O que é, para que serve, segurança e custos." },
+    "beginner": { "name": "Iniciante", "description": "Instalação, primeiros comandos e contexto." },
+    "intermediate": { "name": "Intermediário", "description": "Permissões, configurações, MCP e skills." },
+    "advanced": { "name": "Avançado", "description": "Hooks, subagentes, plugins e automação." }
+  },
+  "NotFound": {
+    "title": "Página não encontrada",
+    "description": "O endereço pode ter mudado ou não existir.",
+    "back": "Voltar ao início"
+  }
+}
