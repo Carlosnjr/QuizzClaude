@@ -15,6 +15,13 @@
       "when": 1798583631167,
       "tag": "20261229223351_security",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1798589795310,
+      "tag": "20261230001635_leaderboard",
+      "breakpoints": true
     }
   ]
 }

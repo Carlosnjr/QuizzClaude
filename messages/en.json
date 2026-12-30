@@ -6,23 +6,46 @@
   "Header": {
     "home": "Claude Code Quiz, home page",
     "language": "Language",
-    "skip": "Skip to content"
+    "skip": "Skip to content",
+    "menu": "Menu",
+    "play": "Play",
+    "ranking": "Ranking",
+    "profile": "Profile"
   },
   "Footer": {
-    "independent": "Independent project, not affiliated with Anthropic."
+    "independent": "Independent project, not affiliated with Anthropic.",
+    "privacy": "Privacy"
   },
   "Home": {
     "title": "How well do you know Claude Code?",
     "subtitle": "Judge 20 statements as true or false. After each answer, you get an explanation and a link to learn more.",
     "levelsTitle": "One path, four levels",
     "levelsIntro": "Everyone starts with business value and works up to automation.",
-    "questions": "{count, plural, one {# question} other {# questions}}"
+    "questions": "{count, plural, one {# question} other {# questions}}",
+    "start": "Start now",
+    "howTitle": "How it works",
+    "how1": "Read the statement and choose True or False. There is no time limit.",
+    "how2": "See right away if you got it right, with an explanation and a link to the official docs.",
+    "how3": "At the end, find out your strengths and what is worth studying.",
+    "guest": "You can play without an account. Sign in to keep your history, join the ranking and earn the certificate."
   },
   "Levels": {
-    "business": { "name": "Business", "description": "What it is, what it is for, security and costs." },
-    "beginner": { "name": "Beginner", "description": "Installation, first commands and context." },
-    "intermediate": { "name": "Intermediate", "description": "Permissions, settings, MCP and skills." },
-    "advanced": { "name": "Advanced", "description": "Hooks, subagents, plugins and automation." }
+    "business": {
+      "name": "Business",
+      "description": "What it is, what it is for, security and costs."
+    },
+    "beginner": {
+      "name": "Beginner",
+      "description": "Installation, first commands and context."
+    },
+    "intermediate": {
+      "name": "Intermediate",
+      "description": "Permissions, settings, MCP and skills."
+    },
+    "advanced": {
+      "name": "Advanced",
+      "description": "Hooks, subagents, plugins and automation."
+    }
   },
   "NotFound": {
     "title": "Page not found",
@@ -33,5 +56,234 @@
     "title": "Something went wrong",
     "description": "The page could not be loaded. Please try again in a moment.",
     "retry": "Try again"
+  },
+  "Topics": {
+    "fundamentals": "Fundamentals",
+    "security": "Security",
+    "costs": "Costs",
+    "context_memory": "Context and memory",
+    "permissions": "Permissions",
+    "configuration": "Configuration",
+    "mcp": "MCP",
+    "skills_plugins": "Skills and plugins",
+    "hooks": "Hooks",
+    "subagents": "Subagents",
+    "automation": "Automation",
+    "workflow": "Workflow"
+  },
+  "Play": {
+    "title": "Game",
+    "startTitle": "Ready to start?",
+    "startText": "There are 20 statements, from business value to automation. Each answer is final, and you can leave and resume later.",
+    "start": "Start game",
+    "levelOf": "Level {level} of {total}",
+    "levelName": "Level {level}: {name}",
+    "continue": "Continue",
+    "progress": "Game progress",
+    "true": "True",
+    "false": "False",
+    "correct": "You got it right!",
+    "wrong": "Not this time",
+    "answerIs": "Answer: {answer}",
+    "source": "Read the official docs (new tab)",
+    "next": "Next",
+    "seeResult": "See result",
+    "shortcuts": "Shortcuts: T for true, F for false, Enter to move on.",
+    "sendFailed": "Your answer could not be sent. Your progress is saved.",
+    "retry": "Try again",
+    "restart": "Start a new game",
+    "restartWarning": "The current game will be abandoned and will not count towards the ranking.",
+    "restartConfirm": "Abandon and start another",
+    "not_enough_questions": "There are not enough published questions yet. Please come back soon!",
+    "rate_limited": "Too many games were started from this network. Try again in an hour."
+  },
+  "Report": {
+    "open": "Report an error in this question",
+    "label": "What is wrong?",
+    "submit": "Send report",
+    "sent": "Report sent. Thanks for helping!",
+    "failed": "Could not send it. Please try again."
+  },
+  "Result": {
+    "title": "Result",
+    "score": "You got {score} out of {total}",
+    "high": "Excellent! You know this subject well.",
+    "mid": "Well on your way! See below what to review.",
+    "low": "Everyone starts somewhere. The explanations below are a great starting point.",
+    "byLevel": "Score by level",
+    "byTopic": "Score by topic",
+    "review": "To review",
+    "allCorrect": "You got everything right. There is nothing to review!",
+    "saveTitle": "Save this game",
+    "saveText": "Sign in within 7 days, in this browser, to keep your result, join the ranking and earn achievements.",
+    "nextSteps": "Next steps",
+    "playAgain": "Play again",
+    "seeRanking": "See ranking"
+  },
+  "Certificate": {
+    "title": "Certificate",
+    "earned": "You earned the certificate!",
+    "nameLabel": "Name on the certificate",
+    "publicWarning": "The name and score will be visible to anyone who has the link.",
+    "issue": "Issue certificate",
+    "keepsBest": "Each person has a single certificate, which only changes for a higher score.",
+    "invalid": "Enter a name with 2 to 60 characters.",
+    "not_eligible": "This game does not qualify for the certificate.",
+    "certifies": "This certifies that",
+    "achieved": "completed the Claude Code Quiz with {score} out of {total} correct answers",
+    "issuedAt": "Issued on {date}",
+    "language": "Language: {language}",
+    "code": "Code: {code}",
+    "disclaimer": "Certificate from an independent project, not affiliated with Anthropic",
+    "verified": "This certificate is authentic and was issued by this site.",
+    "download": "Download image",
+    "linkedin": "Share on LinkedIn (new tab)",
+    "view": "See my certificate"
+  },
+  "Ranking": {
+    "title": "Ranking",
+    "periods": "Period",
+    "weekly": "Weekly",
+    "all_time": "All time",
+    "weekNote": "The week starts on Monday at midnight, São Paulo time.",
+    "position": "Position",
+    "player": "Player",
+    "score": "Score",
+    "you": "(you)",
+    "empty": "Nobody has completed a game in this period. How about being the first?",
+    "signIn": "Sign in to have your games show up here.",
+    "nickname": "Set a nickname in your profile to show up in the ranking."
+  },
+  "Account": {
+    "signIn": "Sign in with Google",
+    "signOut": "Sign out",
+    "login": "Could not sign in. Please try again."
+  },
+  "Profile": {
+    "title": "Profile",
+    "signInText": "Sign in to see your history, streak and achievements. Games you played in this browser in the last 7 days will be saved to your account.",
+    "welcome": "Choose your nickname",
+    "nicknameNote": "It is the only information about you shown in the ranking.",
+    "nickname": "Nickname",
+    "nicknameRules": "3 to 20 letters, numbers, dots, hyphens or underscores, without spaces.",
+    "save": "Save",
+    "saved": "Nickname saved.",
+    "invalid": "That nickname is not valid. Check the rules.",
+    "taken": "That nickname is already taken.",
+    "unauthorized": "Your session has expired. Sign in again.",
+    "streak": "Streak",
+    "streakDays": "{count, plural, one {# day} other {# days}}",
+    "games": "Completed games",
+    "best": "Best score",
+    "history": "History",
+    "historyNote": "Your 20 most recent games.",
+    "noGames": "You have not completed any games yet.",
+    "topics": "Performance by topic",
+    "deleteTitle": "Delete account",
+    "deleteText": "Permanently deletes your profile, games, achievements and certificate. This cannot be undone.",
+    "deleteConfirm": "I understand that this action is permanent",
+    "deleteSubmit": "Delete my account",
+    "admin": "Administration"
+  },
+  "Achievements": {
+    "title": "Achievements",
+    "earned": "Earned on {date}",
+    "locked": "Not earned yet",
+    "first_game": {
+      "name": "First step",
+      "description": "Complete your first game"
+    },
+    "level_business": {
+      "name": "Business mind",
+      "description": "Get all 5 right in the Business level"
+    },
+    "level_advanced": {
+      "name": "Expert",
+      "description": "Get all 5 right in the Advanced level"
+    },
+    "certified": {
+      "name": "Certified",
+      "description": "Score 16 or more"
+    },
+    "perfect": {
+      "name": "Perfect score",
+      "description": "Get all 20 right"
+    },
+    "streak_3": {
+      "name": "Consistency",
+      "description": "Play 3 days in a row"
+    },
+    "streak_7": {
+      "name": "Full week",
+      "description": "Play 7 days in a row"
+    },
+    "ten_games": {
+      "name": "Veteran",
+      "description": "Complete 10 games"
+    }
+  },
+  "Privacy": {
+    "title": "Privacy policy",
+    "intro": "We only collect what the quiz needs to work. We do not use advertising cookies or tracking tools.",
+    "guestTitle": "Playing without an account",
+    "guestText": "We store your answers and a cookie with a random code, valid for 7 days, which lets you resume your game. Games not linked to an account are deleted after 30 days.",
+    "accountTitle": "Signing in with Google",
+    "accountText": "We receive your name, email and profile picture from Google, used only to identify your account. We also store your nickname, games, achievements and certificate. The ranking only shows your nickname.",
+    "certificateTitle": "Certificate",
+    "certificateText": "When you issue a certificate, the name you choose, the score and the date become public to anyone with the link.",
+    "abuseTitle": "Abuse protection",
+    "abuseText": "To limit abuse, we keep a code derived from your IP address, not the address itself, for about a day.",
+    "providersTitle": "Where data is stored",
+    "providersText": "We use Supabase for the database and sign-in, and Vercel for hosting. Servers may be located outside Brazil.",
+    "rightsTitle": "Your rights",
+    "rightsText": "You can see your data in your profile and delete your account there at any time. Deletion erases everything linked to it.",
+    "contact": "Questions or requests about your data: {email}"
+  },
+  "Admin": {
+    "title": "Administration",
+    "metrics": "Metrics",
+    "questions": "Questions",
+    "reports": "Reports",
+    "completion": "Completion",
+    "returning": "Returning players",
+    "evolution": "Change from 1st to 2nd",
+    "conversion": "Guest conversion (30 days)",
+    "goal": "Goal: {goal}",
+    "noData": "No data",
+    "accuracy": "Accuracy by question",
+    "accuracyNote": "From most missed to most answered correctly.",
+    "answers": "Answers",
+    "rate": "Accuracy",
+    "status": "Status",
+    "level": "Level",
+    "topic": "Topic",
+    "answer": "Answer",
+    "statement": "Statement",
+    "explanation": "Explanation",
+    "sourceUrl": "Official source (https)",
+    "all": "All",
+    "filter": "Filter",
+    "empty": "No items found.",
+    "count": "{count, plural, one {# question} other {# questions}}",
+    "draft": "Draft",
+    "in_review": "In review",
+    "published": "Published",
+    "archived": "Archived",
+    "edit": "Edit question",
+    "back": "Back to questions",
+    "portuguese": "Portuguese",
+    "english": "English",
+    "save": "Save changes",
+    "changeStatus": "Change status",
+    "publishNote": "By publishing, you confirm that you checked both languages and the source. Save your changes first.",
+    "saved": "Saved.",
+    "invalid": "Check the fields: something is empty, too long or invalid.",
+    "not_found": "Question not found.",
+    "incomplete": "Required fields for publishing are missing.",
+    "open": "Open",
+    "resolved": "Resolved",
+    "resolve": "Mark as resolved",
+    "reopen": "Reopen",
+    "viewQuestion": "See question"
   }
 }

@@ -1,5 +1,7 @@
 import { defineConfig, devices } from "@playwright/test";
 
+process.loadEnvFile(".env.local");
+
 const port = 3100;
 
 /** Exige `npm run build` antes: os testes usam a versão de produção. */

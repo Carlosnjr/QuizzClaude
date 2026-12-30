@@ -13,7 +13,9 @@
     "test:cloud": "vitest run --project cloud",
     "test:e2e": "playwright test",
     "db:generate": "drizzle-kit generate",
-    "db:migrate": "node --env-file=.env.local scripts/migrate.ts"
+    "db:migrate": "node --env-file=.env.local scripts/migrate.ts",
+    "db:seed-dev": "tsx --env-file=.env.local scripts/seed-dev.mts",
+    "questions:import": "tsx --env-file=.env.local scripts/import-questions.mts"
   },
   "dependencies": {
     "@supabase/ssr": "^0.12.7",
@@ -42,6 +44,7 @@
     "eslint": "^10",
     "eslint-config-next": "16.5.3",
     "tailwindcss": "4.3.3",
+    "tsx": "^4.23.18",
     "typescript": "^5",
     "vitest": "^5.1.2"
   }

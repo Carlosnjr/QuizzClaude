@@ -6,23 +6,46 @@
   "Header": {
     "home": "Quiz Claude Code, página inicial",
     "language": "Idioma",
-    "skip": "Ir para o conteúdo"
+    "skip": "Ir para o conteúdo",
+    "menu": "Menu",
+    "play": "Jogar",
+    "ranking": "Ranking",
+    "profile": "Perfil"
   },
   "Footer": {
-    "independent": "Projeto independente, sem vínculo com a Anthropic."
+    "independent": "Projeto independente, sem vínculo com a Anthropic.",
+    "privacy": "Privacidade"
   },
   "Home": {
     "title": "Quanto você sabe sobre Claude Code?",
     "subtitle": "São 20 afirmações para julgar como verdadeiras ou falsas. A cada resposta, você vê a explicação e um link para se aprofundar.",
     "levelsTitle": "Uma trilha, quatro níveis",
     "levelsIntro": "Todos começam pelo valor para o negócio e avançam até a automação.",
-    "questions": "{count, plural, one {# pergunta} other {# perguntas}}"
+    "questions": "{count, plural, one {# pergunta} other {# perguntas}}",
+    "start": "Começar agora",
+    "howTitle": "Como funciona",
+    "how1": "Leia a afirmação e escolha Verdadeiro ou Falso. Não há limite de tempo.",
+    "how2": "Veja na hora se acertou, com a explicação e o link da documentação oficial.",
+    "how3": "No fim, descubra seus pontos fortes e o que vale estudar.",
+    "guest": "Você pode jogar sem conta. Entre para salvar o histórico, participar do ranking e obter o certificado."
   },
   "Levels": {
-    "business": { "name": "Negócio", "description": "O que é, para que serve, segurança e custos." },
-    "beginner": { "name": "Iniciante", "description": "Instalação, primeiros comandos e contexto." },
-    "intermediate": { "name": "Intermediário", "description": "Permissões, configurações, MCP e skills." },
-    "advanced": { "name": "Avançado", "description": "Hooks, subagentes, plugins e automação." }
+    "business": {
+      "name": "Negócio",
+      "description": "O que é, para que serve, segurança e custos."
+    },
+    "beginner": {
+      "name": "Iniciante",
+      "description": "Instalação, primeiros comandos e contexto."
+    },
+    "intermediate": {
+      "name": "Intermediário",
+      "description": "Permissões, configurações, MCP e skills."
+    },
+    "advanced": {
+      "name": "Avançado",
+      "description": "Hooks, subagentes, plugins e automação."
+    }
   },
   "NotFound": {
     "title": "Página não encontrada",
@@ -33,5 +56,234 @@
     "title": "Algo deu errado",
     "description": "Não foi possível carregar a página. Tente novamente em instantes.",
     "retry": "Tentar novamente"
+  },
+  "Topics": {
+    "fundamentals": "Fundamentos",
+    "security": "Segurança",
+    "costs": "Custos",
+    "context_memory": "Contexto e memória",
+    "permissions": "Permissões",
+    "configuration": "Configuração",
+    "mcp": "MCP",
+    "skills_plugins": "Skills e plugins",
+    "hooks": "Hooks",
+    "subagents": "Subagentes",
+    "automation": "Automação",
+    "workflow": "Fluxo de trabalho"
+  },
+  "Play": {
+    "title": "Partida",
+    "startTitle": "Pronto para começar?",
+    "startText": "São 20 afirmações, do valor para o negócio à automação. Cada resposta é definitiva, e você pode sair e retomar depois.",
+    "start": "Começar partida",
+    "levelOf": "Nível {level} de {total}",
+    "levelName": "Nível {level}: {name}",
+    "continue": "Continuar",
+    "progress": "Progresso da partida",
+    "true": "Verdadeiro",
+    "false": "Falso",
+    "correct": "Você acertou!",
+    "wrong": "Não foi desta vez",
+    "answerIs": "Resposta: {answer}",
+    "source": "Ler na documentação oficial (nova aba)",
+    "next": "Próxima",
+    "seeResult": "Ver resultado",
+    "shortcuts": "Atalhos: V para verdadeiro, F para falso, Enter para avançar.",
+    "sendFailed": "Não foi possível enviar sua resposta. Seu progresso está salvo.",
+    "retry": "Tentar novamente",
+    "restart": "Começar uma nova partida",
+    "restartWarning": "A partida atual será abandonada e não contará para o ranking.",
+    "restartConfirm": "Abandonar e começar outra",
+    "not_enough_questions": "Ainda não há perguntas suficientes publicadas. Volte em breve!",
+    "rate_limited": "Muitas partidas foram iniciadas nesta rede. Tente de novo em uma hora."
+  },
+  "Report": {
+    "open": "Reportar erro nesta pergunta",
+    "label": "O que está errado?",
+    "submit": "Enviar relato",
+    "sent": "Relato enviado. Obrigado por ajudar!",
+    "failed": "Não foi possível enviar. Tente novamente."
+  },
+  "Result": {
+    "title": "Resultado",
+    "score": "Você acertou {score} de {total}",
+    "high": "Excelente! Você domina o assunto.",
+    "mid": "Bom caminho! Veja abaixo o que revisar.",
+    "low": "Todo começo é assim. As explicações abaixo são um ótimo ponto de partida.",
+    "byLevel": "Acertos por nível",
+    "byTopic": "Acertos por tema",
+    "review": "Para revisar",
+    "allCorrect": "Você acertou todas. Não há nada para revisar!",
+    "saveTitle": "Salve esta partida",
+    "saveText": "Entre em até 7 dias, neste navegador, para guardar o resultado, participar do ranking e receber conquistas.",
+    "nextSteps": "Próximos passos",
+    "playAgain": "Jogar de novo",
+    "seeRanking": "Ver ranking"
+  },
+  "Certificate": {
+    "title": "Certificado",
+    "earned": "Você conquistou o certificado!",
+    "nameLabel": "Nome no certificado",
+    "publicWarning": "O nome e a pontuação ficarão visíveis para qualquer pessoa que tenha o link.",
+    "issue": "Emitir certificado",
+    "keepsBest": "Cada pessoa tem um único certificado, que só muda se a pontuação for maior.",
+    "invalid": "Informe um nome de 2 a 60 caracteres.",
+    "not_eligible": "Esta partida não dá direito ao certificado.",
+    "certifies": "Certificamos que",
+    "achieved": "concluiu o Quiz Claude Code com {score} de {total} acertos",
+    "issuedAt": "Emitido em {date}",
+    "language": "Idioma: {language}",
+    "code": "Código: {code}",
+    "disclaimer": "Certificado de um projeto independente, sem vínculo com a Anthropic",
+    "verified": "Este certificado é autêntico e foi emitido por este site.",
+    "download": "Baixar imagem",
+    "linkedin": "Compartilhar no LinkedIn (nova aba)",
+    "view": "Ver meu certificado"
+  },
+  "Ranking": {
+    "title": "Ranking",
+    "periods": "Período",
+    "weekly": "Semanal",
+    "all_time": "Geral",
+    "weekNote": "A semana começa na segunda-feira, à meia-noite de São Paulo.",
+    "position": "Posição",
+    "player": "Jogador",
+    "score": "Acertos",
+    "you": "(você)",
+    "empty": "Ninguém concluiu uma partida neste período. Que tal ser a primeira pessoa?",
+    "signIn": "Entre para que suas partidas apareçam aqui.",
+    "nickname": "Defina um apelido no seu perfil para aparecer no ranking."
+  },
+  "Account": {
+    "signIn": "Entrar com Google",
+    "signOut": "Sair",
+    "login": "Não foi possível entrar. Tente novamente."
+  },
+  "Profile": {
+    "title": "Perfil",
+    "signInText": "Entre para ver seu histórico, sua sequência de dias e suas conquistas. As partidas que você jogou neste navegador nos últimos 7 dias serão salvas na conta.",
+    "welcome": "Escolha seu apelido",
+    "nicknameNote": "É o único dado seu que aparece no ranking.",
+    "nickname": "Apelido",
+    "nicknameRules": "De 3 a 20 letras, números, ponto, hífen ou sublinhado, sem espaços.",
+    "save": "Salvar",
+    "saved": "Apelido salvo.",
+    "invalid": "Esse apelido não é válido. Confira as regras.",
+    "taken": "Esse apelido já está em uso.",
+    "unauthorized": "Sua sessão expirou. Entre novamente.",
+    "streak": "Sequência",
+    "streakDays": "{count, plural, one {# dia} other {# dias}}",
+    "games": "Partidas concluídas",
+    "best": "Melhor pontuação",
+    "history": "Histórico",
+    "historyNote": "As 20 partidas mais recentes.",
+    "noGames": "Você ainda não concluiu nenhuma partida.",
+    "topics": "Desempenho por tema",
+    "deleteTitle": "Excluir conta",
+    "deleteText": "Apaga de forma permanente seu perfil, suas partidas, conquistas e certificado. Não é possível desfazer.",
+    "deleteConfirm": "Entendo que esta ação é definitiva",
+    "deleteSubmit": "Excluir minha conta",
+    "admin": "Administração"
+  },
+  "Achievements": {
+    "title": "Conquistas",
+    "earned": "Conquistada em {date}",
+    "locked": "Ainda não conquistada",
+    "first_game": {
+      "name": "Primeiro passo",
+      "description": "Concluir a primeira partida"
+    },
+    "level_business": {
+      "name": "Visão de negócio",
+      "description": "Acertar as 5 do nível Negócio"
+    },
+    "level_advanced": {
+      "name": "Especialista",
+      "description": "Acertar as 5 do nível Avançado"
+    },
+    "certified": {
+      "name": "Certificado",
+      "description": "Fazer 16 pontos ou mais"
+    },
+    "perfect": {
+      "name": "Gabarito",
+      "description": "Acertar as 20"
+    },
+    "streak_3": {
+      "name": "Constância",
+      "description": "Jogar 3 dias seguidos"
+    },
+    "streak_7": {
+      "name": "Semana completa",
+      "description": "Jogar 7 dias seguidos"
+    },
+    "ten_games": {
+      "name": "Veterano",
+      "description": "Concluir 10 partidas"
+    }
+  },
+  "Privacy": {
+    "title": "Política de privacidade",
+    "intro": "Coletamos só o necessário para o quiz funcionar. Não usamos cookies de publicidade nem ferramentas de rastreamento.",
+    "guestTitle": "Quem joga sem conta",
+    "guestText": "Guardamos suas respostas e um cookie com um código aleatório, válido por 7 dias, que permite retomar a partida. Partidas não vinculadas a uma conta são apagadas após 30 dias.",
+    "accountTitle": "Quem entra com Google",
+    "accountText": "Recebemos do Google seu nome, e-mail e foto de perfil, usados apenas para identificar a conta. Guardamos também apelido, partidas, conquistas e certificado. O ranking mostra só o apelido.",
+    "certificateTitle": "Certificado",
+    "certificateText": "Ao emitir um certificado, o nome que você escolher, a pontuação e a data ficam públicos para quem tiver o link.",
+    "abuseTitle": "Proteção contra abuso",
+    "abuseText": "Para limitar excessos, guardamos por cerca de um dia um código derivado do seu endereço IP, e não o próprio endereço.",
+    "providersTitle": "Onde os dados ficam",
+    "providersText": "Usamos o Supabase para banco de dados e login e a Vercel para hospedagem. Os servidores podem ficar fora do Brasil.",
+    "rightsTitle": "Seus direitos",
+    "rightsText": "Você pode ver seus dados no perfil e excluir a conta ali mesmo, a qualquer momento. A exclusão apaga tudo o que está ligado a ela.",
+    "contact": "Dúvidas ou pedidos sobre seus dados: {email}"
+  },
+  "Admin": {
+    "title": "Administração",
+    "metrics": "Indicadores",
+    "questions": "Perguntas",
+    "reports": "Relatos",
+    "completion": "Conclusão",
+    "returning": "Retorno",
+    "evolution": "Evolução da 1ª para a 2ª",
+    "conversion": "Conversão de visitantes (30 dias)",
+    "goal": "Meta: {goal}",
+    "noData": "Sem dados",
+    "accuracy": "Taxa de acerto por pergunta",
+    "accuracyNote": "Das mais erradas para as mais acertadas.",
+    "answers": "Respostas",
+    "rate": "Acerto",
+    "status": "Estado",
+    "level": "Nível",
+    "topic": "Tema",
+    "answer": "Resposta",
+    "statement": "Afirmação",
+    "explanation": "Explicação",
+    "sourceUrl": "Fonte oficial (https)",
+    "all": "Todos",
+    "filter": "Filtrar",
+    "empty": "Nenhum item encontrado.",
+    "count": "{count, plural, one {# pergunta} other {# perguntas}}",
+    "draft": "Rascunho",
+    "in_review": "Em revisão",
+    "published": "Publicada",
+    "archived": "Arquivada",
+    "edit": "Editar pergunta",
+    "back": "Voltar às perguntas",
+    "portuguese": "Português",
+    "english": "Inglês",
+    "save": "Salvar alterações",
+    "changeStatus": "Mudar estado",
+    "publishNote": "Ao publicar, você confirma que conferiu os dois idiomas e a fonte. Salve as alterações antes.",
+    "saved": "Salvo.",
+    "invalid": "Confira os campos: há algo vazio, longo demais ou inválido.",
+    "not_found": "Pergunta não encontrada.",
+    "incomplete": "Faltam campos obrigatórios para publicar.",
+    "open": "Abertos",
+    "resolved": "Resolvidos",
+    "resolve": "Marcar como resolvido",
+    "reopen": "Reabrir",
+    "viewQuestion": "Ver pergunta"
   }
 }

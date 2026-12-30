@@ -9,6 +9,8 @@
   --primary: #1f5fbf;
   --primary-foreground: #ffffff;
   --ring: #1f5fbf;
+  --success: #1b7a43;
+  --danger: #b3261e;
   color-scheme: light;
 }
 
@@ -21,6 +23,8 @@
   --color-primary: var(--primary);
   --color-primary-foreground: var(--primary-foreground);
   --color-ring: var(--ring);
+  --color-success: var(--success);
+  --color-danger: var(--danger);
   --font-sans: var(--font-geist-sans);
 }
 
@@ -33,6 +37,22 @@
   }
   :focus-visible {
     @apply outline-ring outline-2 outline-offset-2;
+  }
+}
+
+@layer components {
+  .quiz-progress {
+    appearance: none;
+    @apply bg-muted overflow-hidden rounded-full;
+  }
+  .quiz-progress::-webkit-progress-bar {
+    @apply bg-muted;
+  }
+  .quiz-progress::-webkit-progress-value {
+    @apply bg-primary rounded-full transition-all;
+  }
+  .quiz-progress::-moz-progress-bar {
+    @apply bg-primary rounded-full;
   }
 }
 
