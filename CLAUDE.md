@@ -8,7 +8,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 Quiz web de verdadeiro ou falso que ensina Claude Code, em português e inglês. O `prd.md` é a fonte da verdade: leia a seção relevante antes de implementar. As regras de negócio são numeradas (RN01 a RN30, seção 5) e o escopo está na seção 4.
 
-- Trabalhe uma fase por vez (seção 15), com pausa para aprovação ao final de cada uma. **Concluída: fase 1, exceto a conexão com o Supabase de desenvolvimento.**
+- Trabalhe uma fase por vez (seção 15), com pausa para aprovação ao final de cada uma. **Concluída: fase 1.**
 - Se uma regra for ambígua ou inviável, pergunte em vez de presumir.
 - Itens marcados com **[D]** foram decididos pelo dono do produto; não os altere sem confirmação.
 

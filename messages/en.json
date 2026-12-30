@@ -28,5 +28,10 @@
     "title": "Page not found",
     "description": "The address may have changed or may not exist.",
     "back": "Back to home"
+  },
+  "Error": {
+    "title": "Something went wrong",
+    "description": "The page could not be loaded. Please try again in a moment.",
+    "retry": "Try again"
   }
 }

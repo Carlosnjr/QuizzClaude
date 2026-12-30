@@ -28,5 +28,10 @@
     "title": "Página não encontrada",
     "description": "O endereço pode ter mudado ou não existir.",
     "back": "Voltar ao início"
+  },
+  "Error": {
+    "title": "Algo deu errado",
+    "description": "Não foi possível carregar a página. Tente novamente em instantes.",
+    "retry": "Tentar novamente"
   }
 }

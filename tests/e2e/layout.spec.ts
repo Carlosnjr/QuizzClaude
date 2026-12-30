@@ -22,6 +22,14 @@ test("troca de idioma pelo teclado", async ({ page }) => {
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("How well do you know Claude Code?");
 });
 
+test("troca de idioma preserva os parâmetros da URL", async ({ page }) => {
+  await page.goto("/pt?period=week&page=2");
+  const link = page.getByRole("link", { name: "English" });
+  await expect(link).toHaveAttribute("href", "/en?period=week&page=2");
+  await link.click();
+  await expect(page).toHaveURL(/\/en\?period=week&page=2$/);
+});
+
 for (const path of ["/pt", "/en"]) {
   test(`${path} não tem rolagem horizontal nem erros`, async ({ page }) => {
     const errors: string[] = [];

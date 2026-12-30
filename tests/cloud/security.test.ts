@@ -2,6 +2,7 @@ import { createClient } from "@supabase/supabase-js";
 import postgres from "postgres";
 import { afterAll, beforeAll, expect, it } from "vitest";
 import { parseServerEnv, type ServerEnv } from "@/env";
+import { databaseSsl } from "@/server/db/ssl";
 
 let env: ServerEnv;
 let sql: postgres.Sql;
@@ -9,7 +10,7 @@ let sql: postgres.Sql;
 beforeAll(() => {
   env = parseServerEnv(process.env);
   if (env.APP_ENV !== "development") throw new Error("Estes testes só rodam em desenvolvimento");
-  sql = postgres(env.DATABASE_URL, { prepare: false, max: 1 });
+  sql = postgres(env.DATABASE_URL, { prepare: false, max: 1, ssl: databaseSsl(env.DATABASE_URL) });
 });
 afterAll(() => sql?.end());
 
