@@ -8,7 +8,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 Quiz web de verdadeiro ou falso que ensina Claude Code, em português e inglês. O `prd.md` é a fonte da verdade: leia a seção relevante antes de implementar. As regras de negócio são numeradas (RN01 a RN30, seção 5) e o escopo está na seção 4.
 
-- Trabalhe uma fase por vez (seção 15), com pausa para aprovação ao final de cada uma. **Concluída: fase 1.**
+- Trabalhe uma fase por vez (seção 15), com pausa para aprovação ao final de cada uma. **Concluídas: fases 1 a 5. Na fase 6, faltam as ações de uma pessoa: revisar as 60 perguntas, ativar o Google e publicar (passo a passo no README).**
 - Se uma regra for ambígua ou inviável, pergunte em vez de presumir.
 - Itens marcados com **[D]** foram decididos pelo dono do produto; não os altere sem confirmação.
 
@@ -26,6 +26,8 @@ npx vitest run tests/unit/env.test.ts -t "nome do teste"
 npx playwright test tests/e2e/layout.spec.ts --project=desktop
 npm run db:generate -- --name=<nome>  # após mudar src/server/db/schema.ts
 npm run db:migrate                    # aplica no banco de .env.local
+npm run db:seed-dev                   # perguntas fictícias; só em desenvolvimento
+npm run questions:import              # content/questions.json, como in_review
 ```
 
 A máquina de desenvolvimento tem 8 GB de RAM. Lint, tipos, unidade e integração podem rodar em paralelo; build e e2e, em sequência.
@@ -33,9 +35,10 @@ A máquina de desenvolvimento tem 8 GB de RAM. Lint, tipos, unidade e integraç�
 ## Arquitetura
 
 - **`src/domain`**: regras de negócio em funções puras, sem banco. Usa imports relativos, pois o drizzle-kit também carrega esses arquivos.
-- **`src/server`**: acesso a dados, autorização e actions. É o único caminho de escrita.
+- **`src/server`**: acesso a dados, autorização e actions. É o único caminho de escrita. As funções recebem o banco (`Db`) por parâmetro e não conferem sessão; quem confere são as actions e páginas, com `getOwner`, `getUser` e `requireAdmin` de `session.ts`.
 - **`src/app/[locale]`**: contém o layout raiz; não há `src/app/layout.tsx`. O idioma vem de `next/root-params` em `src/i18n/request.ts`. Server Actions não têm root params e precisam passar o `locale` explicitamente.
-- **`src/proxy.ts`**: detecção de idioma. A renovação da sessão do Supabase entra aqui na fase 3.
+- **`src/proxy.ts`**: renova a sessão do Supabase e detecta o idioma.
+- Cada página em `admin/` chama `requireAdmin`: o layout não protege as páginas.
 - Links internos usam `@/i18n/navigation`, não `next/link`.
 - shadcn/ui está configurado em `components.json`; os componentes são adicionados quando necessários.
 

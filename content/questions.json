@@ -1,0 +1,1082 @@
+[
+  {
+    "slug": "where-it-runs",
+    "level": "business",
+    "topic": "fundamentals",
+    "answer": false,
+    "sourceUrl": "https://code.claude.com/docs/en/overview",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "O Claude Code só pode ser usado no terminal.",
+        "explanation": "Além do terminal, ele está disponível em extensões para editores de código, em aplicativo para computador e no navegador."
+      },
+      "en": {
+        "statement": "Claude Code can only be used in the terminal.",
+        "explanation": "Besides the terminal, it is available in code editor extensions, as a desktop app and in the browser."
+      }
+    }
+  },
+  {
+    "slug": "what-it-does",
+    "level": "business",
+    "topic": "fundamentals",
+    "answer": true,
+    "sourceUrl": "https://code.claude.com/docs/en/overview",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "O Claude Code consegue ler um projeto de software, alterar arquivos e executar comandos.",
+        "explanation": "Ele é uma ferramenta que age no projeto: entende o código existente, faz mudanças e usa as ferramentas de desenvolvimento da equipe."
+      },
+      "en": {
+        "statement": "Claude Code can read a software project, change files and run commands.",
+        "explanation": "It is a tool that acts on the project: it understands the existing code, makes changes and uses the team's development tools."
+      }
+    }
+  },
+  {
+    "slug": "plain-language",
+    "level": "business",
+    "topic": "fundamentals",
+    "answer": true,
+    "sourceUrl": "https://code.claude.com/docs/en/quickstart",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "É possível pedir uma tarefa ao Claude Code em linguagem comum, sem escrever código.",
+        "explanation": "Você descreve o que deseja com suas palavras, e ele procura as informações necessárias no projeto e propõe ou faz as mudanças."
+      },
+      "en": {
+        "statement": "You can ask Claude Code for a task in everyday language, without writing code.",
+        "explanation": "You describe what you want in your own words, and it looks for the information it needs in the project and proposes or makes the changes."
+      }
+    }
+  },
+  {
+    "slug": "tedious-tasks",
+    "level": "business",
+    "topic": "fundamentals",
+    "answer": true,
+    "sourceUrl": "https://code.claude.com/docs/en/overview",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "Escrever testes e notas de versão está entre os usos indicados para o Claude Code.",
+        "explanation": "A documentação cita tarefas trabalhosas que costumam ser adiadas, como criar testes, atualizar componentes e redigir notas de versão."
+      },
+      "en": {
+        "statement": "Writing tests and release notes is among the suggested uses for Claude Code.",
+        "explanation": "The documentation mentions tedious tasks that tend to be put off, such as creating tests, updating components and drafting release notes."
+      }
+    }
+  },
+  {
+    "slug": "mobile-access",
+    "level": "business",
+    "topic": "fundamentals",
+    "answer": true,
+    "sourceUrl": "https://code.claude.com/docs/en/claude-code-on-the-web",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "Uma tarefa iniciada na nuvem continua em andamento mesmo se a pessoa fechar o notebook.",
+        "explanation": "As sessões na nuvem não dependem do seu computador. Você pode acompanhar e orientar o trabalho a partir de outro aparelho."
+      },
+      "en": {
+        "statement": "A task started in the cloud keeps running even if the person closes their laptop.",
+        "explanation": "Cloud sessions do not depend on your computer. You can follow and steer the work from another device."
+      }
+    }
+  },
+  {
+    "slug": "internet-required",
+    "level": "business",
+    "topic": "fundamentals",
+    "answer": false,
+    "sourceUrl": "https://code.claude.com/docs/en/setup",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "O Claude Code funciona sem conexão com a internet depois de instalado.",
+        "explanation": "A conexão com a internet é um requisito, pois os pedidos são processados por modelos que ficam fora do seu computador."
+      },
+      "en": {
+        "statement": "Claude Code works without an internet connection once it is installed.",
+        "explanation": "An internet connection is a requirement, because requests are processed by models that run outside your computer."
+      }
+    }
+  },
+  {
+    "slug": "human-review",
+    "level": "business",
+    "topic": "security",
+    "answer": true,
+    "sourceUrl": "https://code.claude.com/docs/en/security",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "Quem usa o Claude Code continua responsável por revisar o que ele propõe.",
+        "explanation": "As proteções reduzem riscos, mas a documentação deixa claro que avaliar a segurança do código e dos comandos propostos cabe ao usuário."
+      },
+      "en": {
+        "statement": "People who use Claude Code remain responsible for reviewing what it proposes.",
+        "explanation": "The safeguards reduce risk, but the documentation makes clear that checking whether proposed code and commands are safe is up to the user."
+      }
+    }
+  },
+  {
+    "slug": "risk-free",
+    "level": "business",
+    "topic": "security",
+    "answer": false,
+    "sourceUrl": "https://code.claude.com/docs/en/security",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "As proteções do Claude Code eliminam o risco de ataques.",
+        "explanation": "Elas reduzem bastante o risco, mas a documentação afirma que nenhum sistema é totalmente imune. Boas práticas de segurança continuam necessárias."
+      },
+      "en": {
+        "statement": "Claude Code's safeguards eliminate the risk of attacks.",
+        "explanation": "They significantly reduce risk, but the documentation states that no system is completely immune. Good security practices are still needed."
+      }
+    }
+  },
+  {
+    "slug": "commercial-training",
+    "level": "business",
+    "topic": "security",
+    "answer": false,
+    "sourceUrl": "https://code.claude.com/docs/en/data-usage",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "Por padrão, a Anthropic treina modelos generativos com o código enviado por clientes dos planos Team e Enterprise.",
+        "explanation": "Nos termos comerciais, isso não acontece, a menos que o cliente escolha fornecer seus dados para a melhoria dos modelos."
+      },
+      "en": {
+        "statement": "By default, Anthropic trains generative models on code sent by Team and Enterprise customers.",
+        "explanation": "Under commercial terms this does not happen, unless the customer chooses to provide their data for model improvement."
+      }
+    }
+  },
+  {
+    "slug": "consumer-choice",
+    "level": "business",
+    "topic": "security",
+    "answer": true,
+    "sourceUrl": "https://code.claude.com/docs/en/data-usage",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "Quem usa um plano individual pode escolher se seus dados ajudam a melhorar futuros modelos.",
+        "explanation": "Nos planos individuais, essa é uma opção da conta, que pode ser alterada nas configurações de privacidade."
+      },
+      "en": {
+        "statement": "People on an individual plan can choose whether their data helps improve future models.",
+        "explanation": "On individual plans this is an account option, which can be changed in the privacy settings."
+      }
+    }
+  },
+  {
+    "slug": "org-rules",
+    "level": "business",
+    "topic": "security",
+    "answer": true,
+    "sourceUrl": "https://code.claude.com/docs/en/settings",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "Uma empresa pode definir regras de uso do Claude Code que valem para toda a organização.",
+        "explanation": "As configurações gerenciadas são distribuídas pela organização e servem para aplicar políticas de segurança e conformidade."
+      },
+      "en": {
+        "statement": "A company can set Claude Code usage rules that apply to the whole organization.",
+        "explanation": "Managed settings are deployed by the organization and are used to enforce security and compliance policies."
+      }
+    }
+  },
+  {
+    "slug": "cost-factors",
+    "level": "business",
+    "topic": "costs",
+    "answer": false,
+    "sourceUrl": "https://code.claude.com/docs/en/costs",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "O gasto com o Claude Code é igual para todos os desenvolvedores, qualquer que seja a forma de uso.",
+        "explanation": "O custo varia bastante conforme o modelo escolhido, o tamanho do projeto e o modo de uso, como manter várias tarefas em paralelo."
+      },
+      "en": {
+        "statement": "Claude Code costs the same for every developer, however they use it.",
+        "explanation": "Cost varies widely with the chosen model, the size of the project and usage patterns, such as running several tasks in parallel."
+      }
+    }
+  },
+  {
+    "slug": "pilot-group",
+    "level": "business",
+    "topic": "costs",
+    "answer": true,
+    "sourceUrl": "https://code.claude.com/docs/en/costs",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "Para estimar o custo de uma equipe, a recomendação é começar com um pequeno grupo piloto.",
+        "explanation": "Como o consumo varia, a documentação sugere medir o uso de um grupo pequeno antes de ampliar para todos."
+      },
+      "en": {
+        "statement": "To estimate the cost for a team, the recommendation is to start with a small pilot group.",
+        "explanation": "Because consumption varies, the documentation suggests measuring a small group's usage before a wider rollout."
+      }
+    }
+  },
+  {
+    "slug": "track-usage",
+    "level": "business",
+    "topic": "costs",
+    "answer": false,
+    "sourceUrl": "https://code.claude.com/docs/en/costs",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "O Claude Code não oferece meios de acompanhar o consumo.",
+        "explanation": "Há um comando que mostra o uso, e as organizações contam com recursos para acompanhar e limitar gastos."
+      },
+      "en": {
+        "statement": "Claude Code offers no way to track consumption.",
+        "explanation": "There is a command that shows usage, and organizations have features to monitor and limit spending."
+      }
+    }
+  },
+  {
+    "slug": "cloud-separate-charge",
+    "level": "business",
+    "topic": "costs",
+    "answer": false,
+    "sourceUrl": "https://code.claude.com/docs/en/claude-code-on-the-web",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "Usar o Claude Code na nuvem gera uma cobrança à parte pelo computador virtual.",
+        "explanation": "As sessões na nuvem consomem os limites de uso do plano, mas não há cobrança separada pela máquina virtual."
+      },
+      "en": {
+        "statement": "Using Claude Code in the cloud brings a separate charge for the virtual computer.",
+        "explanation": "Cloud sessions count toward the plan's usage limits, but there is no separate charge for the virtual machine."
+      }
+    }
+  },
+  {
+    "slug": "claude-md-session-start",
+    "level": "beginner",
+    "topic": "context_memory",
+    "answer": true,
+    "sourceUrl": "https://code.claude.com/docs/en/memory",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "O arquivo CLAUDE.md é lido pelo Claude Code no início de cada sessão.",
+        "explanation": "Ele guarda instruções persistentes, como padrões e comandos do projeto, que passam a fazer parte do contexto."
+      },
+      "en": {
+        "statement": "Claude Code reads the CLAUDE.md file at the start of each session.",
+        "explanation": "It holds persistent instructions, such as project conventions and commands, which become part of the context."
+      }
+    }
+  },
+  {
+    "slug": "clear-command-context",
+    "level": "beginner",
+    "topic": "context_memory",
+    "answer": false,
+    "sourceUrl": "https://code.claude.com/docs/en/commands",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "O comando /clear mantém no contexto o histórico da conversa atual.",
+        "explanation": "Ele inicia uma nova conversa com contexto vazio. Para liberar espaço e continuar a mesma conversa, use /compact."
+      },
+      "en": {
+        "statement": "The /clear command keeps the current conversation history in context.",
+        "explanation": "It starts a new conversation with empty context. To free up space and continue the same conversation, use /compact."
+      }
+    }
+  },
+  {
+    "slug": "compact-command",
+    "level": "beginner",
+    "topic": "context_memory",
+    "answer": true,
+    "sourceUrl": "https://code.claude.com/docs/en/commands",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "O comando /compact libera espaço no contexto resumindo a conversa até o momento.",
+        "explanation": "A conversa é substituída por um resumo. Você pode incluir instruções para indicar o que o resumo deve priorizar."
+      },
+      "en": {
+        "statement": "The /compact command frees up context by summarizing the conversation so far.",
+        "explanation": "The conversation is replaced by a summary. You can add instructions to say what the summary should focus on."
+      }
+    }
+  },
+  {
+    "slug": "init-command",
+    "level": "beginner",
+    "topic": "context_memory",
+    "answer": true,
+    "sourceUrl": "https://code.claude.com/docs/en/memory",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "O comando /init analisa o projeto e gera uma primeira versão do CLAUDE.md.",
+        "explanation": "Ele registra comandos de build, instruções de teste e convenções que encontra. Depois, vale refinar o arquivo à mão."
+      },
+      "en": {
+        "statement": "The /init command analyzes the project and generates a first version of CLAUDE.md.",
+        "explanation": "It records the build commands, test instructions and conventions it finds. After that, it is worth refining the file by hand."
+      }
+    }
+  },
+  {
+    "slug": "init-overwrite",
+    "level": "beginner",
+    "topic": "context_memory",
+    "answer": false,
+    "sourceUrl": "https://code.claude.com/docs/en/memory",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "Se já existir um CLAUDE.md, o comando /init o substitui por um arquivo novo.",
+        "explanation": "Nesse caso, ele sugere melhorias em vez de sobrescrever o arquivo existente."
+      },
+      "en": {
+        "statement": "If a CLAUDE.md already exists, the /init command replaces it with a new file.",
+        "explanation": "In that case, it suggests improvements instead of overwriting the existing file."
+      }
+    }
+  },
+  {
+    "slug": "claude-md-length",
+    "level": "beginner",
+    "topic": "context_memory",
+    "answer": false,
+    "sourceUrl": "https://code.claude.com/docs/en/memory",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "Quanto mais longo o CLAUDE.md, melhor o Claude segue as instruções.",
+        "explanation": "Arquivos longos ocupam mais contexto e reduzem a adesão. A recomendação é manter instruções específicas e concisas."
+      },
+      "en": {
+        "statement": "The longer the CLAUDE.md, the better Claude follows the instructions.",
+        "explanation": "Long files take up more context and reduce adherence. The recommendation is to keep instructions specific and concise."
+      }
+    }
+  },
+  {
+    "slug": "context-command",
+    "level": "beginner",
+    "topic": "context_memory",
+    "answer": true,
+    "sourceUrl": "https://code.claude.com/docs/en/commands",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "O comando /context mostra o que está ocupando a janela de contexto.",
+        "explanation": "Ele exibe o uso atual de forma visual e sugere otimizações, o que ajuda a decidir quando resumir ou recomeçar a conversa."
+      },
+      "en": {
+        "statement": "The /context command shows what is filling the context window.",
+        "explanation": "It displays current usage visually and suggests optimizations, which helps you decide when to summarize or restart the conversation."
+      }
+    }
+  },
+  {
+    "slug": "native-install-updates",
+    "level": "beginner",
+    "topic": "fundamentals",
+    "answer": true,
+    "sourceUrl": "https://code.claude.com/docs/en/setup",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "A instalação nativa do Claude Code se atualiza em segundo plano.",
+        "explanation": "As instalações nativas se mantêm atualizadas sozinhas. Já as feitas por Homebrew ou WinGet exigem atualização manual por padrão."
+      },
+      "en": {
+        "statement": "The native installation of Claude Code updates itself in the background.",
+        "explanation": "Native installations keep themselves up to date. Installations through Homebrew or WinGet need manual updates by default."
+      }
+    }
+  },
+  {
+    "slug": "doctor-command",
+    "level": "beginner",
+    "topic": "fundamentals",
+    "answer": true,
+    "sourceUrl": "https://code.claude.com/docs/en/setup",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "O comando `claude doctor` ajuda a diagnosticar problemas de instalação e configuração.",
+        "explanation": "Ele mostra a situação da instalação e erros nos arquivos de configuração, com sugestões de correção, sem iniciar uma sessão."
+      },
+      "en": {
+        "statement": "The `claude doctor` command helps diagnose installation and configuration problems.",
+        "explanation": "It shows the health of the installation and errors in settings files, with suggested fixes, without starting a session."
+      }
+    }
+  },
+  {
+    "slug": "continue-flag",
+    "level": "beginner",
+    "topic": "workflow",
+    "answer": true,
+    "sourceUrl": "https://code.claude.com/docs/en/cli-reference",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "O comando `claude -c` retoma a conversa mais recente do diretório atual.",
+        "explanation": "A opção -c vem de \"continue\". Para escolher uma sessão específica, use `claude -r` com o identificador ou o nome dela."
+      },
+      "en": {
+        "statement": "The `claude -c` command resumes the most recent conversation in the current directory.",
+        "explanation": "The -c option stands for \"continue\". To pick a specific session, use `claude -r` with its ID or name."
+      }
+    }
+  },
+  {
+    "slug": "rewind-command",
+    "level": "beginner",
+    "topic": "workflow",
+    "answer": false,
+    "sourceUrl": "https://code.claude.com/docs/en/checkpointing",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "O comando /rewind desfaz a conversa, mas não consegue restaurar arquivos editados pelo Claude.",
+        "explanation": "Ele permite restaurar o código, a conversa ou ambos, porque as edições feitas pelas ferramentas de arquivo são registradas."
+      },
+      "en": {
+        "statement": "The /rewind command undoes the conversation but cannot restore files edited by Claude.",
+        "explanation": "It lets you restore the code, the conversation or both, because edits made by the file tools are tracked."
+      }
+    }
+  },
+  {
+    "slug": "checkpoints-vs-git",
+    "level": "beginner",
+    "topic": "workflow",
+    "answer": false,
+    "sourceUrl": "https://code.claude.com/docs/en/checkpointing",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "Os checkpoints do Claude Code substituem o uso do Git.",
+        "explanation": "Eles servem para recuperação rápida na sessão. Para histórico permanente e colaboração, continue usando controle de versão."
+      },
+      "en": {
+        "statement": "Claude Code checkpoints replace the use of Git.",
+        "explanation": "They are meant for quick recovery within a session. For permanent history and collaboration, keep using version control."
+      }
+    }
+  },
+  {
+    "slug": "git-natural-language",
+    "level": "beginner",
+    "topic": "workflow",
+    "answer": true,
+    "sourceUrl": "https://code.claude.com/docs/en/quickstart",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "É possível pedir ao Claude Code, em linguagem natural, que faça um commit.",
+        "explanation": "Operações do Git podem ser pedidas em conversa, como \"faça commit das minhas mudanças com uma mensagem descritiva\"."
+      },
+      "en": {
+        "statement": "You can ask Claude Code in natural language to make a commit.",
+        "explanation": "Git operations can be requested in conversation, such as \"commit my changes with a descriptive message\"."
+      }
+    }
+  },
+  {
+    "slug": "verification",
+    "level": "beginner",
+    "topic": "workflow",
+    "answer": false,
+    "sourceUrl": "https://code.claude.com/docs/en/best-practices",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "Dar ao Claude uma forma de verificar o trabalho, como testes, não faz diferença no resultado.",
+        "explanation": "Com testes ou outra checagem executável, ele percebe os próprios erros e os corrige antes de entregar."
+      },
+      "en": {
+        "statement": "Giving Claude a way to check its work, such as tests, makes no difference to the result.",
+        "explanation": "With tests or another check it can run, it notices its own mistakes and fixes them before handing over the work."
+      }
+    }
+  },
+  {
+    "slug": "vague-prompts",
+    "level": "beginner",
+    "topic": "workflow",
+    "answer": false,
+    "sourceUrl": "https://code.claude.com/docs/en/best-practices",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "Um pedido vago costuma dar resultados tão bons quanto um pedido específico.",
+        "explanation": "Indicar arquivos, restrições e o resultado esperado reduz correções. O Claude não tem como saber o que você não contou."
+      },
+      "en": {
+        "statement": "A vague request usually gives results as good as a specific one.",
+        "explanation": "Naming files, constraints and the expected result reduces corrections. Claude cannot know what you have not told it."
+      }
+    }
+  },
+  {
+    "slug": "deny-over-allow",
+    "level": "intermediate",
+    "topic": "permissions",
+    "answer": false,
+    "sourceUrl": "https://code.claude.com/docs/en/permissions",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "Se uma regra allow e uma deny se aplicam à mesma ação, vale a allow.",
+        "explanation": "A ordem de avaliação é deny, ask e allow. A primeira correspondência decide, então deny prevalece."
+      },
+      "en": {
+        "statement": "If an allow rule and a deny rule both match the same action, the allow rule wins.",
+        "explanation": "The evaluation order is deny, ask, then allow. The first match decides, so deny prevails."
+      }
+    }
+  },
+  {
+    "slug": "permissions-command",
+    "level": "intermediate",
+    "topic": "permissions",
+    "answer": true,
+    "sourceUrl": "https://code.claude.com/docs/en/permissions",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "O comando /permissions permite ver e gerenciar as regras de permissão.",
+        "explanation": "A tela lista as regras e o arquivo de configuração de onde cada uma vem, e permite adicionar ou remover regras."
+      },
+      "en": {
+        "statement": "The /permissions command lets you view and manage permission rules.",
+        "explanation": "The dialog lists the rules and the settings file each one comes from, and lets you add or remove rules."
+      }
+    }
+  },
+  {
+    "slug": "claude-md-enforcement",
+    "level": "intermediate",
+    "topic": "permissions",
+    "answer": false,
+    "sourceUrl": "https://code.claude.com/docs/en/permissions",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "Escrever \"não use curl\" no CLAUDE.md bloqueia o comando da mesma forma que uma regra deny.",
+        "explanation": "O CLAUDE.md orienta o modelo, mas não impõe limites. Quem aplica as regras de permissão é o próprio Claude Code."
+      },
+      "en": {
+        "statement": "Writing \"do not use curl\" in CLAUDE.md blocks the command just like a deny rule does.",
+        "explanation": "CLAUDE.md guides the model but does not enforce limits. Permission rules are enforced by Claude Code itself."
+      }
+    }
+  },
+  {
+    "slug": "plan-mode",
+    "level": "intermediate",
+    "topic": "permissions",
+    "answer": true,
+    "sourceUrl": "https://code.claude.com/docs/en/permission-modes",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "O modo de planejamento serve para o Claude pesquisar e propor mudanças antes de começar o trabalho.",
+        "explanation": "Ele explora o projeto e escreve um plano. As edições pelas ferramentas de arquivo costumam ficar bloqueadas até a sua aprovação."
+      },
+      "en": {
+        "statement": "Plan mode is meant for Claude to research and propose changes before starting the work.",
+        "explanation": "It explores the project and writes a plan. Edits through the file tools are usually blocked until you approve."
+      }
+    }
+  },
+  {
+    "slug": "bypass-permissions",
+    "level": "intermediate",
+    "topic": "permissions",
+    "answer": false,
+    "sourceUrl": "https://code.claude.com/docs/en/permission-modes",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "O modo bypassPermissions é indicado para o uso diário no computador pessoal.",
+        "explanation": "Ele dispensa quase todas as confirmações, por isso a documentação o recomenda apenas para contêineres e máquinas virtuais isolados."
+      },
+      "en": {
+        "statement": "The bypassPermissions mode is recommended for daily use on a personal computer.",
+        "explanation": "It skips almost every confirmation, so the documentation recommends it only for isolated containers and virtual machines."
+      }
+    }
+  },
+  {
+    "slug": "shift-tab",
+    "level": "intermediate",
+    "topic": "permissions",
+    "answer": true,
+    "sourceUrl": "https://code.claude.com/docs/en/permission-modes",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "No terminal, Shift+Tab alterna entre os modos de permissão.",
+        "explanation": "O atalho muda o modo durante a sessão, sem editar arquivos de configuração."
+      },
+      "en": {
+        "statement": "In the terminal, Shift+Tab switches between permission modes.",
+        "explanation": "The shortcut changes the mode during the session, without editing settings files."
+      }
+    }
+  },
+  {
+    "slug": "shared-settings",
+    "level": "intermediate",
+    "topic": "configuration",
+    "answer": true,
+    "sourceUrl": "https://code.claude.com/docs/en/settings",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "O arquivo .claude/settings.json pode ir para o Git para que a equipe use as mesmas configurações.",
+        "explanation": "Ele guarda permissões, hooks e outras definições do projeto. Preferências pessoais ficam em .claude/settings.local.json."
+      },
+      "en": {
+        "statement": "The .claude/settings.json file can be committed to Git so the team uses the same settings.",
+        "explanation": "It holds permissions, hooks and other project settings. Personal preferences go in .claude/settings.local.json."
+      }
+    }
+  },
+  {
+    "slug": "local-over-project",
+    "level": "intermediate",
+    "topic": "configuration",
+    "answer": false,
+    "sourceUrl": "https://code.claude.com/docs/en/settings",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "Uma chave em .claude/settings.json prevalece sobre a mesma chave em .claude/settings.local.json.",
+        "explanation": "É o contrário: a configuração local do projeto tem precedência sobre a compartilhada, o que permite ajustes pessoais."
+      },
+      "en": {
+        "statement": "A key in .claude/settings.json overrides the same key in .claude/settings.local.json.",
+        "explanation": "It is the other way around: project local settings take precedence over shared ones, which allows personal adjustments."
+      }
+    }
+  },
+  {
+    "slug": "user-settings",
+    "level": "intermediate",
+    "topic": "configuration",
+    "answer": true,
+    "sourceUrl": "https://code.claude.com/docs/en/settings",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "As configurações em ~/.claude/settings.json valem para todos os seus projetos na mesma máquina.",
+        "explanation": "Esse é o escopo de usuário, adequado para preferências pessoais, como tema e modelo padrão."
+      },
+      "en": {
+        "statement": "Settings in ~/.claude/settings.json apply to all your projects on the same machine.",
+        "explanation": "This is the user scope, suited to personal preferences such as theme and default model."
+      }
+    }
+  },
+  {
+    "slug": "mcp-purpose",
+    "level": "intermediate",
+    "topic": "mcp",
+    "answer": true,
+    "sourceUrl": "https://code.claude.com/docs/en/mcp",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "O MCP permite conectar o Claude Code a ferramentas e fontes de dados externas.",
+        "explanation": "O Model Context Protocol é um padrão aberto para integrar serviços como bancos de dados e gerenciadores de tarefas."
+      },
+      "en": {
+        "statement": "MCP lets you connect Claude Code to external tools and data sources.",
+        "explanation": "The Model Context Protocol is an open standard for integrating services such as databases and issue trackers."
+      }
+    }
+  },
+  {
+    "slug": "mcp-project-scope",
+    "level": "intermediate",
+    "topic": "mcp",
+    "answer": true,
+    "sourceUrl": "https://code.claude.com/docs/en/mcp",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "Servidores MCP de escopo de projeto ficam no arquivo .mcp.json e podem ser compartilhados com a equipe.",
+        "explanation": "O arquivo fica na raiz do projeto e pode ir para o controle de versão. Os escopos local e de usuário ficam em ~/.claude.json."
+      },
+      "en": {
+        "statement": "Project-scoped MCP servers live in the .mcp.json file and can be shared with the team.",
+        "explanation": "The file sits at the project root and can be checked into version control. Local and user scopes live in ~/.claude.json."
+      }
+    }
+  },
+  {
+    "slug": "mcp-audited",
+    "level": "intermediate",
+    "topic": "mcp",
+    "answer": false,
+    "sourceUrl": "https://code.claude.com/docs/en/security",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "A Anthropic faz auditoria de segurança de todos os servidores MCP.",
+        "explanation": "Ela avalia conectores antes de listá-los no diretório, mas não audita nem gerencia servidores. Use os de fornecedores em que você confia."
+      },
+      "en": {
+        "statement": "Anthropic runs security audits on every MCP server.",
+        "explanation": "It reviews connectors before listing them in its directory, but does not security-audit or manage servers. Use ones from providers you trust."
+      }
+    }
+  },
+  {
+    "slug": "skill-loading",
+    "level": "intermediate",
+    "topic": "skills_plugins",
+    "answer": false,
+    "sourceUrl": "https://code.claude.com/docs/en/skills",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "O conteúdo completo de cada skill entra no contexto assim que a sessão começa.",
+        "explanation": "Em geral, só a descrição é carregada no início. O corpo da skill entra no contexto quando ela é usada."
+      },
+      "en": {
+        "statement": "The full content of each skill enters the context as soon as the session starts.",
+        "explanation": "In general, only the description is loaded at the start. The body of the skill enters the context when it is used."
+      }
+    }
+  },
+  {
+    "slug": "skill-file",
+    "level": "intermediate",
+    "topic": "skills_plugins",
+    "answer": true,
+    "sourceUrl": "https://code.claude.com/docs/en/skills",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "Uma skill é definida por um arquivo SKILL.md com instruções.",
+        "explanation": "O arquivo traz um cabeçalho com metadados, como a descrição, e o texto com as instruções. A pasta pode ter arquivos de apoio."
+      },
+      "en": {
+        "statement": "A skill is defined by a SKILL.md file with instructions.",
+        "explanation": "The file has a header with metadata, such as the description, and the text with the instructions. The folder can hold supporting files."
+      }
+    }
+  },
+  {
+    "slug": "worktree-isolation",
+    "level": "intermediate",
+    "topic": "workflow",
+    "answer": false,
+    "sourceUrl": "https://code.claude.com/docs/en/worktrees",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "Sessões em worktrees diferentes do Git editam os mesmos arquivos no disco.",
+        "explanation": "Cada worktree é um diretório separado, com seus arquivos e sua branch. Assim, sessões paralelas não atropelam as edições umas das outras."
+      },
+      "en": {
+        "statement": "Sessions in different Git worktrees edit the same files on disk.",
+        "explanation": "Each worktree is a separate directory with its own files and branch, so parallel sessions do not trample each other's edits."
+      }
+    }
+  },
+  {
+    "slug": "pretooluse-exit-2",
+    "level": "advanced",
+    "topic": "hooks",
+    "answer": true,
+    "sourceUrl": "https://code.claude.com/docs/en/hooks",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "Um hook PreToolUse que termina com código de saída 2 bloqueia a chamada da ferramenta.",
+        "explanation": "O código 2 sinaliza bloqueio e, como PreToolUse ocorre antes da execução, a ferramenta não chega a rodar."
+      },
+      "en": {
+        "statement": "A PreToolUse hook that exits with code 2 blocks the tool call.",
+        "explanation": "Code 2 signals a block and, since PreToolUse fires before execution, the tool does not run."
+      }
+    }
+  },
+  {
+    "slug": "posttooluse-block",
+    "level": "advanced",
+    "topic": "hooks",
+    "answer": false,
+    "sourceUrl": "https://code.claude.com/docs/en/hooks",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "Um hook PostToolUse com código de saída 2 impede que a ferramenta seja executada.",
+        "explanation": "Quando PostToolUse dispara, a ferramenta já rodou. O código 2 apenas mostra a mensagem de erro ao Claude."
+      },
+      "en": {
+        "statement": "A PostToolUse hook that exits with code 2 prevents the tool from running.",
+        "explanation": "By the time PostToolUse fires, the tool has already run. Code 2 only shows the error message to Claude."
+      }
+    }
+  },
+  {
+    "slug": "hooks-deterministic",
+    "level": "advanced",
+    "topic": "hooks",
+    "answer": true,
+    "sourceUrl": "https://code.claude.com/docs/en/hooks-guide",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "Hooks servem para garantir que uma ação ocorra, sem depender de o modelo decidir executá-la.",
+        "explanation": "São comandos executados em pontos definidos do ciclo de vida, o que dá controle determinístico, como formatar após cada edição."
+      },
+      "en": {
+        "statement": "Hooks are used to ensure an action happens without relying on the model to decide to run it.",
+        "explanation": "They are commands run at defined points in the lifecycle, which gives deterministic control, such as formatting after each edit."
+      }
+    }
+  },
+  {
+    "slug": "hook-without-matcher",
+    "level": "advanced",
+    "topic": "hooks",
+    "answer": false,
+    "sourceUrl": "https://code.claude.com/docs/en/hooks",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "Em PreToolUse, um grupo de hooks sem matcher não é ativado.",
+        "explanation": "Sem matcher, ou com \"*\", o grupo é ativado em todas as ocorrências do evento. O matcher serve para filtrar."
+      },
+      "en": {
+        "statement": "In PreToolUse, a hook group without a matcher is not activated.",
+        "explanation": "Without a matcher, or with \"*\", the group activates on every occurrence of the event. The matcher is there to filter."
+      }
+    }
+  },
+  {
+    "slug": "stop-hook",
+    "level": "advanced",
+    "topic": "hooks",
+    "answer": true,
+    "sourceUrl": "https://code.claude.com/docs/en/hooks",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "Um hook no evento Stop pode fazer o Claude continuar trabalhando em vez de encerrar.",
+        "explanation": "Com código de saída 2, o hook impede a parada e a conversa continua. É útil para exigir, por exemplo, que os testes passem."
+      },
+      "en": {
+        "statement": "A hook on the Stop event can make Claude keep working instead of finishing.",
+        "explanation": "With exit code 2, the hook prevents the stop and the conversation continues. It is useful, for example, to require passing tests."
+      }
+    }
+  },
+  {
+    "slug": "subagent-context",
+    "level": "advanced",
+    "topic": "subagents",
+    "answer": true,
+    "sourceUrl": "https://code.claude.com/docs/en/sub-agents",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "Cada subagente trabalha em sua própria janela de contexto.",
+        "explanation": "Assim, buscas e registros extensos não ocupam a conversa principal, que recebe apenas o resultado resumido."
+      },
+      "en": {
+        "statement": "Each subagent works in its own context window.",
+        "explanation": "This way, searches and long logs do not fill up the main conversation, which only receives the summarized result."
+      }
+    }
+  },
+  {
+    "slug": "subagent-usage",
+    "level": "advanced",
+    "topic": "subagents",
+    "answer": false,
+    "sourceUrl": "https://code.claude.com/docs/en/sub-agents",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "O trabalho dos subagentes não conta para os limites de uso.",
+        "explanation": "Cada subagente faz suas próprias requisições, que contam para os mesmos limites. Usar vários em paralelo aumenta o consumo."
+      },
+      "en": {
+        "statement": "Work done by subagents does not count towards usage limits.",
+        "explanation": "Each subagent sends its own requests, which count toward the same limits. Running several in parallel increases consumption."
+      }
+    }
+  },
+  {
+    "slug": "subagent-tools-omitted",
+    "level": "advanced",
+    "topic": "subagents",
+    "answer": false,
+    "sourceUrl": "https://code.claude.com/docs/en/sub-agents",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "Um subagente sem o campo tools fica sem acesso a ferramentas.",
+        "explanation": "Quando o campo é omitido, ele herda todas as ferramentas disponíveis para subagentes. Preencha-o para restringir o acesso."
+      },
+      "en": {
+        "statement": "A subagent without the tools field has no access to tools.",
+        "explanation": "When the field is omitted, it inherits every tool available to subagents. Fill it in to restrict access."
+      }
+    }
+  },
+  {
+    "slug": "subagent-location",
+    "level": "advanced",
+    "topic": "subagents",
+    "answer": true,
+    "sourceUrl": "https://code.claude.com/docs/en/sub-agents",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "Subagentes de um projeto podem ser definidos em arquivos Markdown na pasta .claude/agents/.",
+        "explanation": "O cabeçalho define nome, descrição e ferramentas; o corpo traz as instruções. Versionar a pasta permite que a equipe os use."
+      },
+      "en": {
+        "statement": "A project's subagents can be defined in Markdown files in the .claude/agents/ folder.",
+        "explanation": "The header sets the name, description and tools; the body holds the instructions. Committing the folder lets the team use them."
+      }
+    }
+  },
+  {
+    "slug": "plugin-bundle",
+    "level": "advanced",
+    "topic": "skills_plugins",
+    "answer": true,
+    "sourceUrl": "https://code.claude.com/docs/en/plugins/overview",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "Um plugin pode reunir skills, agentes, hooks e servidores MCP em um único pacote.",
+        "explanation": "O Claude Code instala e carrega esses componentes como uma unidade, o que facilita distribuí-los entre projetos e equipes."
+      },
+      "en": {
+        "statement": "A plugin can bundle skills, agents, hooks and MCP servers in a single package.",
+        "explanation": "Claude Code installs and loads these components as one unit, which makes them easier to share across projects and teams."
+      }
+    }
+  },
+  {
+    "slug": "plugin-arbitrary-code",
+    "level": "advanced",
+    "topic": "skills_plugins",
+    "answer": false,
+    "sourceUrl": "https://code.claude.com/docs/en/plugins/security",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "Um plugin instalado fica impedido de executar código no seu computador.",
+        "explanation": "Plugins podem executar código arbitrário com os privilégios do seu usuário. Avalie a origem e o conteúdo antes de instalar."
+      },
+      "en": {
+        "statement": "An installed plugin is prevented from running code on your computer.",
+        "explanation": "Plugins can run arbitrary code with your user privileges. Check the source and the contents before installing."
+      }
+    }
+  },
+  {
+    "slug": "print-mode",
+    "level": "advanced",
+    "topic": "automation",
+    "answer": true,
+    "sourceUrl": "https://code.claude.com/docs/en/headless",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "A opção -p executa o Claude Code de forma não interativa, adequada para scripts.",
+        "explanation": "Com `claude -p \"pedido\"`, ele responde e encerra. É a base para usar o Claude Code em automações e integração contínua."
+      },
+      "en": {
+        "statement": "The -p option runs Claude Code non-interactively, which suits scripts.",
+        "explanation": "With `claude -p \"request\"`, it answers and exits. This is the basis for using Claude Code in automation and continuous integration."
+      }
+    }
+  },
+  {
+    "slug": "json-output",
+    "level": "advanced",
+    "topic": "automation",
+    "answer": false,
+    "sourceUrl": "https://code.claude.com/docs/en/headless",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "No modo não interativo, a resposta do Claude Code só pode ser obtida como texto simples.",
+        "explanation": "A opção --output-format também aceita json e stream-json, que trazem metadados úteis para scripts, como o ID da sessão."
+      },
+      "en": {
+        "statement": "In non-interactive mode, Claude Code's response is only available as plain text.",
+        "explanation": "The --output-format option also accepts json and stream-json, which include metadata useful for scripts, such as the session ID."
+      }
+    }
+  },
+  {
+    "slug": "github-mention",
+    "level": "advanced",
+    "topic": "automation",
+    "answer": true,
+    "sourceUrl": "https://code.claude.com/docs/en/github-actions",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "Com a integração do GitHub Actions, mencionar @claude em um pull request pode acionar o Claude Code.",
+        "explanation": "A menção em um comentário de issue ou pull request faz o workflow analisar o código, implementar mudanças e enviar commits."
+      },
+      "en": {
+        "statement": "With the GitHub Actions integration, mentioning @claude in a pull request can trigger Claude Code.",
+        "explanation": "A mention in an issue or pull request comment makes the workflow analyze code, implement changes and push commits."
+      }
+    }
+  },
+  {
+    "slug": "github-api-key",
+    "level": "advanced",
+    "topic": "automation",
+    "answer": false,
+    "sourceUrl": "https://code.claude.com/docs/en/github-actions",
+    "verifiedAt": "2026-12-29",
+    "translations": {
+      "pt": {
+        "statement": "Na integração com o GitHub Actions, a chave de API deve ficar escrita no arquivo do workflow.",
+        "explanation": "Chaves não devem ir para o repositório. Guarde-as nos secrets do GitHub e apenas faça referência a elas no workflow."
+      },
+      "en": {
+        "statement": "In the GitHub Actions integration, the API key should be written in the workflow file.",
+        "explanation": "Keys should not be committed to the repository. Store them in GitHub secrets and only reference them in the workflow."
+      }
+    }
+  }
+]

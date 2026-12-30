@@ -3,7 +3,6 @@ import { answerKey, deleteGuestGames, deleteUser, guestHash, playAll, signIn, sq
 
 test.describe.configure({ timeout: 90_000 });
 test.afterEach(({ context }) => deleteGuestGames(context));
-test.afterAll(() => sql.end());
 
 const start = async (page: import("@playwright/test").Page) => {
   await page.goto("/pt");

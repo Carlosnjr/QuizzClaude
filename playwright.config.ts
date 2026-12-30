@@ -8,7 +8,8 @@ const port = 3100;
 export default defineConfig({
   testDir: "tests/e2e",
   fullyParallel: true,
-  workers: 2,
+  // O tempo é quase todo de espera pela rede, então 3 cabem em 8 GB de RAM.
+  workers: 3,
   use: { baseURL: `http://localhost:${port}`, trace: "retain-on-failure" },
   projects: [
     { name: "desktop", use: { ...devices["Desktop Chrome"] } },

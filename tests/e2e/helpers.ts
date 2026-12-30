@@ -9,7 +9,8 @@ import { databaseSsl } from "../../src/server/db/ssl";
 if (process.env.APP_ENV !== "development") throw new Error("O e2e exige APP_ENV=development em .env.local");
 
 const url = process.env.DATABASE_URL!;
-export const sql = postgres(url, { prepare: false, max: 2, ssl: databaseSsl(url) });
+// Compartilhada pelos arquivos que rodam no mesmo processo: fecha sozinha quando ociosa.
+export const sql = postgres(url, { prepare: false, max: 2, idle_timeout: 5, ssl: databaseSsl(url) });
 
 const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL!;
 const admin = createClient(supabaseUrl, process.env.SUPABASE_SECRET_KEY!, { auth: { persistSession: false } });
